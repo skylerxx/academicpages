@@ -20,9 +20,9 @@ Beyond my daily routine, I play tennis.
 
 ## News and Opportunities
 
-- [Dec 2026] Our project [Intergenerational Wealth Transfers](https://skylerxx.github.io/academicpages/Wealth-Transfers/) (with [Aruni Mitra](https://arunimitra.com/) and [Tim Jackson](https://sites.google.com/view/timjackson/home)) has some opportunities to get involved, feel free to reach out.
+[Dec 2026] Our project [Intergenerational Wealth Transfers](https://skylerxx.github.io/academicpages/Wealth-Transfers/) (with [Aruni Mitra](https://arunimitra.com/) and [Tim Jackson](https://sites.google.com/view/timjackson/home)) has some opportunities to get involved, feel free to reach out.
 
-- [Nov 2026] PhD students: If you are interested in the [AiDEA](https://skylerxx.github.io/academicpages/AiDEA/) project, we will be running a [Data Study Group](https://www.turing.ac.uk/collaborate-turing/data-study-groups) programme at The Alan Turing Institute in March 2027. You can apply [here](https://www.turing.ac.uk/collaborate-turing/data-study-groups/get-involved-researcher).
+[Nov 2026] PhD students: If you are interested in the [AiDEA](https://skylerxx.github.io/academicpages/AiDEA/) project, we will be running a [Data Study Group](https://www.turing.ac.uk/collaborate-turing/data-study-groups) programme at The Alan Turing Institute in March 2027. You can apply [here](https://www.turing.ac.uk/collaborate-turing/data-study-groups/get-involved-researcher).
 
 
 
