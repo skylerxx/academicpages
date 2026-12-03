@@ -8,4 +8,3 @@ This study presents a comprehensive analysis of travel patterns in the UK, with 
 
 The paper is now published and can be accessed via [here.](https://www.turing.ac.uk/sites/default/files/2025-03/dft_dec_2022_dsg_report_final_publish_opt.pdf) 
 
-*Joint work with Department for Transport and The Alan Turing Institute DSG, 2022.*
