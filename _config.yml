@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Skyler Xie"
   avatar           : "Skyler_Xie_id.jpg"
-  bio              : "Researcher & Advisor | Economics & Data Science "
+  bio              : "Principal Investigator | Economics & Data Science "
   location         : "London/Manchester, UK"
   employer         : 
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : #"http://yourfullgooglescholarurl.com"
-  email            : "skyler.xie@hotmail.com"
+  email            : "sxie@turing.ac.uk"
   researchgate     :  #example: "https://www.researchgate.net/profile/yourprofile"
   uri              : "https://www.turing.ac.uk/people/enrichment-students/skyler-xie"
   bitbucket        :
@@ -109,7 +109,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "Skyler_Xie"
+  twitter          :
   vine             :
   weibo            :
   xing             :
