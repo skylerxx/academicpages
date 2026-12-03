@@ -9,5 +9,3 @@ This project addresses the challenge of fluctuating renewable energy sources and
 The final report is published and can be accessed via [here.](https://www.turing.ac.uk/sites/default/files/2024-09/turing_dsg_report_dec_2023_johnson_matthey_final_publish_opt.pdf) 
 
 
-*Joint work with Johnson Matthey and The Alan Turing Institute DSG, 2023*
-
