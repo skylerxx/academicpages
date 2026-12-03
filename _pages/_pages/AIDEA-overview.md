@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "AI Adoption and Economic Impact"
-permalink: /ai-adoption/
+permalink: /AiDEA/
 author_profile: true
 ---
 
