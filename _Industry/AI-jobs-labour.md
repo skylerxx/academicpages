@@ -1,6 +1,6 @@
 ---
 title: "Innovate UK: Skill supply–demand gaps for AI jobs in the UK labour market"
-excerpt: "We document substantial variation in AI-related labour demand over time. <img src='https://raw.githubusercontent.com/skylerxx/academicpages/master/images/national_job_postings_trend.png' width='600' height='350'>"
+excerpt: "We document substantial variation in AI-related labour demand over time and develop a model to integrate high-frequency labour demand indicators into economic forecasting . <img src='https://raw.githubusercontent.com/skylerxx/academicpages/master/images/national_job_postings_trend.png' width='600' height='400'>"
 collection: Industry
 ---
 
