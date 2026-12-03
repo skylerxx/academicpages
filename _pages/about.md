@@ -17,7 +17,6 @@ My research focuses on AI and emerging technologies in organisation and industri
 Beyond my daily routine, I play tennis.
 
 ---
-
 ## News and Opportunities
 
 [Dec 2026] Our project [Intergenerational Wealth Transfers](https://skylerxx.github.io/academicpages/Wealth-Transfers/) (with [Aruni Mitra](https://arunimitra.com/) and [Tim Jackson](https://sites.google.com/view/timjackson/home)) has some opportunities to get involved, feel free to reach out.
