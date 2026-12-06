@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a Principal Investigator for the project [AiDEA](https://skylerxx.github.io/academicpages/AiDEA/) (AI Diffusion and Economic Aggregation) at the Alan Turing Institute, supported by Mata’s Open Source AI Fellowship. I am also part of the Applied Science Team at the Institute.
+I am currently a Principal Investigator for the project [AiDEA](https://skylerxx.github.io/academicpages/AiDEA/) (AI Diffusion and Economic Aggregation) at the Alan Turing Institute, supported by [Meta’s Open Source AI Fellowship](https://www.gov.uk/government/news/uks-best-ai-engineers-can-apply-now-to-build-tech-for-public-services-in-1-million-fellowship). I am also part of the Applied Science Team at the Institute.
 
 I finished my PhD at Warwick, having been a doctoral researcher at The Alan Turing Institute, during which I held a visiting PhD position at Imperial College London. Previously, I studied at the University of Manchester. 
 
