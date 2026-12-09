@@ -67,15 +67,15 @@ Chair of Staff-Student Liaison Committee
 
 # Invited Talks and Presentations
 
-* Taming Turbulence: Forecasting Through the Structure of Volatility. ***Bank of England***, *London (2025)*
+* Forecasting Through the Structure of Volatility. ***Bank of England***, *London (2025)*
 * **AI UK**. *Westminster, UK (2025)*
-* The Game We All Play: Navigating Success Through Econometrics and Network Science. ***Pint of Science UK*** *(2024, 2023)*
+* Navigating Success Through Econometrics and Network Science. ***Pint of Science UK*** *(2024)*
 * Dynamics of Ranking in Competitive System. ***VU Amsterdam*** *(2024);* ***City, University of London*** *(2024)*
-* Modelling with Multidimensional Panel Data. *Finance Group,* ***Warwick Business School*** *(2023)*
-* Beyond the Apex: Momentum, Paradox and Ripples of Stars in Competitive Organisations. *Behavioural Science Group,* ***Warwick Business School*** *(2023)*
-* Laggards Matter: Low-Performers and Group Performance. ***Ruhr-Universität Bochum***, *Germany (2023);* ***AMA Winter Academic Conference***, *USA (2023);* ***WBS Organisation and Work Group*** (2023); ***WBS Behavioural Science Group*** (2022)
-* Leveraging social capital in an inclusive organisation. ***Warwick MBA Professional Networks*** *at The Shard, London (2022)*
-* Modelling the discontinuous change with growth model. ***Warwick Business School*** *(2022);* ***Warwick Doctoral College*** *(2021)*
+* Modelling with Multidimensional Panel Data. *Finance Group,* ***Warwick*** *(2023)*
+* Beyond the Apex: Momentum, Paradox and Ripples of Stars. *Behavioural Science Group,* ***Warwick*** *(2023)*
+* Laggards Matter: Low-Performers and Group Performance. ***Ruhr-Universität Bochum***, *Germany (2023);* ***AMA Winter Conference***, *USA (2023);* ***WBS Organisation and Work Group*** (2023); ***WBS Behavioural Science Group*** (2022)
+* Leveraging social capital in an inclusive organisation. ***Warwick MBA Professional Networks*** *London (2022)*
+* Modelling the discontinuous change with growth model. ***Warwick Doctoral College*** *(2021)*
 * Digital Firms and Ecosystems. ***Henley Business School*** *(2019)*
 * Artificial Intelligence and Digital Healthcare. ***International Digital Healthcare and Medical Analytics Conference*** *(2019)*
 * Alliance MBS Doctoral Research Conference. ***University of Manchester*** *(2019)*
