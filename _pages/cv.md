@@ -9,6 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
+
 # Positions
 
 **The Alan Turing Institute** *Nov 2026 – Present*  
@@ -39,31 +40,30 @@ Received distinction for both taught modules and final dissertation.
 **Reading Group and Brown Bag Seminar** *Jan 2024 – Jan 2025*  
 Organiser, Finance and Economics Programme, The Alan Turing Institute
 
-**The Alan Turing Institute** *2022 - 2023*  
+**The Alan Turing Institute** *Jan 2022 - Jan 2023*  
 Project Facilitator of Data Study Group
 
-**University of Warwick** *October 2021 – Present*  
+**University of Warwick** *Oct 2021 – Oct 2023*  
 Co-founder of Quantitative Solution Network 
 
-**Warwick University Doctoral Programme** *November 2020 – September 2021*  
+**Warwick University Doctoral Programme** *Nov 2020 – Sep 2021*  
 Chair of Staff-Student Liaison Committee
 
 # Research Funding and Grants
 
-* **AI Diffusion and Economic Aggregation**. *UK Department for Science, Innovation and Technology (DSIT) and Meta's Open Source AI Fellowship, 2026*
+**AI Diffusion and Economic Aggregation**. *UK Department for Science, Innovation and Technology (DSIT) and Meta's Open Source AI Fellowship, 2026*
 
-* **Causal Inference and Machine Learning for High-Dimensional and High-Frequency Panel Data**. *Enrichment Scheme, The Alan Turing Institute, 2023*
+**Causal Inference and Machine Learning for High-Dimensional and High-Frequency Panel Data**. *Enrichment Scheme, The Alan Turing Institute, 2023*
 
 # Awards and Honours 
 
 * Outstanding Doctoral Student Achievements. *University of Warwick (2024)*
 * AMA-Sheth Foundation Doctoral Fellowship (2024)
 * Turing Enrichment Scheme Grant. *The Alan Turing Institute (2023)*
-* Outstanding Contribution to Teaching Award. *Warwick Business School (2022)*
+* Outstanding Contribution to Teaching Award. *University of Warwick (2022)*
 * Research Engagement Fund for Quantitative Solution Network. *Warwick Doctoral College (2021)*
 * PhD Scholarship Award. *University of Warwick (2020)*
 * Alan Rugman Research Scholarship. *Henley Business School, University of Reading (2019)*
-* Research Grant. *University of National University of Ireland Galway (2019)*
 
 # Invited Talks and Presentations
 
