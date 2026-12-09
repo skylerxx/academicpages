@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: "Academic Experience"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,20 +9,12 @@ redirect_from:
 
 {% include base_path %}
 
-# Education
+# Positions
 
-**The Alan Turing Institute** *PhD Student*  
-Econometrics and Data Science
+**The Alan Turing Institute** *Nov 2026 – Present*  
+Principal Investigator *London, UK*
 
-**The University of Warwick** *PhD Candidate*  
-Passed with Distinction in the MPhil stage.
-
-**The University of Manchester** *MRes (Distinction)*  
-Received distinction for both taught modules and final dissertation.
-
-# Academic Experience
-
-**The Alan Turing Institute** *Sep 2024 – Present*  
+**The Alan Turing Institute** *Sep 2024 – Nov 2026*  
 Applied Science Advisor (Data Science and AI) *London, UK*
 
 **Imperial College London** *October 2023 – Jan 2025*  
@@ -31,20 +23,36 @@ PhD Visiting Fellow *London, UK*
 **University of Warwick** *September 2021 – September 2024*  
 Senior Graduate Teaching Assistant *Coventry, UK*
 
+# Education
+
+**The Alan Turing Institute** *PhD Student*   
+Econometrics and Data Science
+
+**The University of Warwick** *PhD Candidate*  
+Passed with Distinction in the MPhil stage.
+
+**The University of Manchester** *MRes (Distinction)*  
+Received distinction for both taught modules and final dissertation.
+
 # Service and Responsibility
 
-**Reading Group and Brown Bag Seminar** *Jan 2024 – Present*  
-Organiser at The Alan Turing Institute
+**Reading Group and Brown Bag Seminar** *Jan 2024 – Jan 2025*  
+Organiser, Finance and Economics Programme, The Alan Turing Institute
 
 **The Alan Turing Institute** *2022 - 2023*  
 Project Facilitator of Data Study Group
 
-**Warwick Doctoral College** *October 2021 – Present*  
+**University of Warwick** *October 2021 – Present*  
 Co-founder of Quantitative Solution Network 
 
 **Warwick University Doctoral Programme** *November 2020 – September 2021*  
 Chair of Staff-Student Liaison Committee
 
+# Research Funding and Grants
+
+* **AI Diffusion and Economic Aggregation**. *UK Department for Science, Innovation and Technology (DSIT) and Meta's Open Source AI Fellowship, 2026*
+
+* **Causal Inference and Machine Learning for High-Dimensional and High-Frequency Panel Data**. *Enrichment Scheme, The Alan Turing Institute, 2023*
 
 # Awards and Honours 
 
@@ -59,46 +67,18 @@ Chair of Staff-Student Liaison Committee
 
 # Invited Talks and Presentations
 
-* **Taming Turbulence: Forecasting Through the Structure of Volatility**  
-Bank of England, London.  *Sep 2025*
-
-* **AI UK**  
-Westminster, UK.  *March 2025*
-
-* **The Game We All Play: Navigating Success Through Econometrics and Network Science**  
-Pint of Science UK.  *May 2024, 2023*
-
-* **Dynamics of Ranking in Competitive System**  
-  City, University of London.  *Jan 2024*  
-  VU Amsterdam.  *July 2024* 
-
-* **Modelling with Multidimensional Panel Data**  
-Finance Group, Warwick Business School.  *Nov 2023*
-
-* **Beyond the Apex: Momentum, Paradox and Ripples of Stars in Competitive Organisations**  
-Behavioural Science Group, Warwick Business School.  *Jun 2023*
-
-* **Laggards Matter: Discover the role of laggard employees in team performance**  
-  WBS Behavioural Science Group. *May 2022*  
-  Ruhr-Universität Bochum, Germany. *2023*  
-  AMA Winter Academic Conference. USA *Feb 2023*  
-  WBS Organisation and Work Group. *Oct 2023*
-
-* **Leveraging social capital in an inclusive organisation**  
-Warwick MBA Professional Networks at The Shard, London. *Sep 2022*
-
-* **Modelling the discontinuous change with growth model**  
-  Warwick Doctoral College. *Aug 2021*  
-  Warwick Business School. *Jan 2022*
-
-* **Digital firms and digital ecosystems: Thoughts on their internationalisation**  
-Henley Business School. *Nov 2019*
-
-* **Artificial intelligence and digital healthcare: The patient’s perspective**  
-International Digital Healthcare and Medical Analytics Conference. *Jun 2019*
-
-* **Alliance MBS Doctoral Research Conference**  
-University of Manchester. *May 2019*
+* Taming Turbulence: Forecasting Through the Structure of Volatility. ***Bank of England***, *London (2025)*
+* **AI UK**. *Westminster, UK (2025)*
+* The Game We All Play: Navigating Success Through Econometrics and Network Science. ***Pint of Science UK*** *(2024, 2023)*
+* Dynamics of Ranking in Competitive System. ***VU Amsterdam*** *(2024);* ***City, University of London*** *(2024)*
+* Modelling with Multidimensional Panel Data. *Finance Group,* ***Warwick Business School*** *(2023)*
+* Beyond the Apex: Momentum, Paradox and Ripples of Stars in Competitive Organisations. *Behavioural Science Group,* ***Warwick Business School*** *(2023)*
+* Laggards Matter: Low-Performers and Group Performance. ***Ruhr-Universität Bochum***, *Germany (2023);* ***AMA Winter Academic Conference***, *USA (2023);* ***WBS Organisation and Work Group*** (2023); ***WBS Behavioural Science Group*** (2022)
+* Leveraging social capital in an inclusive organisation. ***Warwick MBA Professional Networks*** *at The Shard, London (2022)*
+* Modelling the discontinuous change with growth model. ***Warwick Business School*** *(2022);* ***Warwick Doctoral College*** *(2021)*
+* Digital Firms and Ecosystems. ***Henley Business School*** *(2019)*
+* Artificial Intelligence and Digital Healthcare. ***International Digital Healthcare and Medical Analytics Conference*** *(2019)*
+* Alliance MBS Doctoral Research Conference. ***University of Manchester*** *(2019)*
 
 # Skills
 * Programming & Softwares: R, Python, MATLAB, Stata, NVIVO, Qualtrics, $\LaTeX$, Git, Adobe Premiere Pro.
